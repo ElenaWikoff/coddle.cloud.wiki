@@ -1,6 +1,6 @@
 The Fish model includes detailed information on fish species.
 
-<img width="1459" height="361" alt="fish-cards" src="https://github.com/user-attachments/assets/38781a49-d1cb-4893-823a-3d3c8eba6c54" />
+<img alt="Screenshot of Coddle.cloud showcasing a fish instance on the fish database" src="https://github.com/user-attachments/assets/38781a49-d1cb-4893-823a-3d3c8eba6c54" />
 
 # Attributes
 - id: Primary key
