@@ -1,0 +1,2 @@
+
+The types are locations, fish, and lure. Locations contain the fish species present there as one of the attributes, fish contains the suitable lure types. Lure contains the fish species suitable for each lure. That way, the three types are closely interlinked together.
