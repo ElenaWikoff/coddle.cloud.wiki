@@ -1,0 +1,7 @@
+In this unit test file, I implemented tests to validate the core functionality of our RESTful API for the Fish, Lures, and Locations models. I started with schema validation and used the Flask test client to simulate API requests and verify that each endpoint returns the expected JSON structure. For example, in the test_fish_schema, test_lures_schema, and test_locations_schema methods, I checked that all required fields—such as id, common_name, type, and others—exist in the response payload, ensuring the backend models are correctly structured and serialized.
+
+In addition, I also wrote GET request tests to confirm that the /api/fish, /api/lures, and /api/locations endpoints return a status code of 200 and the proper content type (application/json). These tests provide a baseline check that the endpoints are reachable and return correctly formatted data.
+
+Furthermore, I tested the pagination logic for the Fish and Lures endpoints by asserting the presence of pagination and results fields to ensure that the number of results does not exceed limit. Both default pagination and custom limits were tested.
+
+I commented out unit tests for POST, PUT, and DELETE operations for all three models. These tests simulate creation, update, and deletion of records, and are structured to check both response status codes (e.g., 201 for successful creation, 204 for deletion) and content types. These tests can be enabled in a development or testing environment once the backend routes and database permissions are fully functional.
