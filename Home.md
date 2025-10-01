@@ -1,0 +1,1 @@
+Local fishing data can be a hassle to find. Mainly dispensed non-standard federal wildlife services. Coddle.cloud's map provides a seamless means for fishers to find local fishing spots (even those less popular). You can use the Fish Database to figure out info on local fish species to ensure your ready to tackle _\*wink\*_ your next fishing day.
