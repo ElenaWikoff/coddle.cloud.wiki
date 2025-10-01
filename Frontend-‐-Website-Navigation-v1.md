@@ -13,42 +13,42 @@ The Splash/Home page includes a hero banner that lets the user know the intent o
 
 ### Fishing Spots Page
 
-![](uploads/9db1c3ca8ae2a942408bc3f4da08555d/fishing-spots-page.mp4)
+https://github.com/user-attachments/assets/8bc15410-6990-4a78-bfc5-3c61d966be40
 
 The Fishing Spots page provides a list (later map) of local fishing spots pulled from the database. Clicking on a spot takes you to its page, where more information can be found.
 
 ### Fishing Spot Page
 
-![](uploads/6bbba293e45190c1adcb5c11883083cf/spot-page.mp4)
+https://github.com/user-attachments/assets/9d3396e9-e6a5-45a2-b194-f48b2952d134
 
 A Fishing Spot page shows you further information about the location, including the fish species that can be found and caught. Information about prime fishing spots comes from experienced knowledge and research on [FisherMap](https://usa.fishermap.org/).
 
 ### Fish Database
 
-![](uploads/ce7bcf9f9966ebd6ca6a81e6e2d013f6/fish-species-page.mp4)
+[![](uploads/ce7bcf9f9966ebd6ca6a81e6e2d013f6/fish-species-page.mp4)](https://github.com/user-attachments/assets/9e8ab179-0a12-4963-a281-cd8153c5f1c6)
 
 The FishDB provides a list of fish species, with an emphasis on those local to the area. Clicking on a card takes you to a Fish page where more information can be found.
 
 ### Fish Page
 
-![](uploads/db3e4d70c670ca506f1e63262cbbd9b0/fish-page.mp4)
+https://github.com/user-attachments/assets/1e15d6c2-2992-48ed-8b25-d595228aa8ae
 
 A Fish page provides additional information aggregated from [FishBase](https://www.fishbase.se/), an extensive database on fish. The images are all found on Wikimedia Commons and are under the public domain.
 
 ### Lures Page
 
-![](uploads/4449ce854518d2651d36c8aec3f356b8/lures-page.mp4)
+https://github.com/user-attachments/assets/ff8975c6-8ac8-44bb-ae27-9b547d375b96
 
 The Lures Page is a listing showing a number of available lures. Clicking on one brings you to a Lure Page.
 
 ### Lure Page
 
-![](uploads/1485f0868b0d7b4db13bcb1137d9a64b/lure-page.mp4)
+https://github.com/user-attachments/assets/573476e3-6e86-4b2d-a08f-a80960021a3c
 
 A Lure Page provides additional information about the lure, including its brand, type, application, and what types of fish it's best for catching.
 
 ### About Page
 
-![](uploads/1dedda89f42ef03007b8e33a7fda4ef2/about-page.mp4)
+https://github.com/user-attachments/assets/c36c720b-5f7d-4e6a-b211-d94c5d0d1e47
 
 The About Page includes information on the Coddle.cloud team and their contributions to the GitLab repository.
